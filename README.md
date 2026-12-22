@@ -54,3 +54,18 @@ Avant de remettre votre travail :
 - Respectez strictement les noms de fichiers et la structure demandée.
 
 ---
+
+---
+
+## 📂 Contenu de ce dépôt (rendu)
+
+- **Livrables (Exercice 6)** à la racine : `app.py`, `templates/index.html`, `static/script.js`, `static/style.css`
+- `Exo1` … `Exo6` : chaque étape du TP (Exo4 = résultats des tests des endpoints)
+- `sql/database.sql` : création de `db_persons.person` + données de départ
+
+### Lancer
+```bash
+mysql -u root -p < sql/database.sql      # mot de passe : pass_root
+pip install flask flask-mysql
+python app.py                            # http://localhost:5000
+```

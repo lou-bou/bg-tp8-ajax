@@ -1,0 +1,128 @@
+/* page */
+body {
+    margin: 8px;
+    border: 1px solid #dddddd;
+    font-family: Calibri, 'Gill Sans', 'Gill Sans MT', 'Trebuchet MS', sans-serif;
+    font-size: 13px;
+}
+
+/* formulaires d'ajout et d'édition */
+#form_container,
+#form_edit_container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px;
+}
+
+#form_container[hidden],
+#form_edit_container[hidden] {
+    display: none;
+}
+
+.form_label {
+    font-weight: bold;
+}
+
+.form_field {
+    height: 2em;
+}
+
+/* tableau */
+#table_container {
+    padding: 0 12px;
+}
+
+table, th, td {
+    border: 1px solid #eeeeee;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th {
+    background: #1077ba;
+    color: white;
+    padding: 8px 5px;
+}
+
+th, td {
+    padding: 5px;
+}
+
+.col_number {
+    text-align: center;
+}
+
+.col_text {
+    text-align: left;
+}
+
+.col_chkbox {
+    text-align: center;
+    width: 5%;
+}
+
+.col_edit {
+    text-align: center;
+    width: 10%;
+}
+
+.col_edit button {
+    background-color: #eeeeee;
+    color: #999999;
+    font-weight: normal;
+    padding: 3px 6px;
+}
+
+/* résumé */
+#container_summary {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(221, 220, 220);
+    padding: 0 10px;
+}
+
+#container_summary p {
+    margin: 6px 0;
+}
+
+/* boutons */
+#container_btn {
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 6px;
+    padding: 10px 0;
+}
+
+button {
+    border: none;
+    color: white;
+    font-weight: bold;
+    padding: 6px 10px;
+    cursor: pointer;
+}
+
+.btn-add {
+    background-color: #1db81d;
+    height: 32px;
+}
+
+.btn-actualiser {
+    background-color: black;
+    height: 32px;
+    cursor: pointer;
+    border: 0px;
+    color: white;
+    font-weight: bold;
+}
+
+.btn-del {
+    background-color: #ff0000;
+}
+
+.btn-console {
+    background-color: #bf8f00;
+}
